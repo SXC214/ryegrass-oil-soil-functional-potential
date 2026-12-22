@@ -1,0 +1,8 @@
+package	source	use	version
+R	R distribution	execution	4.4.3
+stats	R distribution	weighted means and medians	4.4.3
+utils	R distribution	table input/output	4.4.3
+data.table	CRAN	data extraction and joins	1.17.8
+Biostrings	Bioconductor	reading representative DNA sequences	2.74.1
+digest	CRAN	SHA-256	0.6.37
+jsonlite	CRAN	reading placement metadata	2.0.0

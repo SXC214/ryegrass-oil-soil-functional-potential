@@ -1,0 +1,70 @@
+file_or_table	field_or_fields	definition_and_denominator	unit_or_encoding
+all tables	day	Experimental sampling day and local prediction batch. A label must only be joined to other feature tables from the same day.	60 or 150
+sample and summary tables	sample_id	Unique sample of one pot at one time point.	Original anonymous sequencing sample ID
+sample and summary tables	pot_id	Independent experimental pot followed at both time points.	36 shared pot identifiers
+sample and summary tables	planting	Planting state.	0 unplanted, 1 planted
+sample and summary tables	condition	Amendment and dose code used in the manuscript.	none, HB150, HB350, HB550, PHB500, PHB1500
+sample and summary tables	cell_id	One day, planting state and amendment condition.	24 cells, three sampled pots each
+sample and summary tables	KO	KEGG Orthology identifier.	K00496, K01055, K01856, K03464, K05550
+sample and summary tables	gene	Manuscript short name for the KO.	alkB, pcaD, catB, catC, benB/xylY
+sample and summary tables	source_id	Stable ID for one complete genus-level lineage, including unresolved lineages.	Join inputs/lineage_dictionary.tsv
+inputs/lineage_dictionary.tsv	genus_lineage	Six ranks in the archived taxonomic assignment, joined in order by a vertical bar.	Full lineage identifier
+inputs/lineage_dictionary.tsv	kingdom, phylum, class, order, family, genus	Archived taxonomy used to group contributing sequences.	Original rank labels
+inputs/lineage_dictionary.tsv	resolved_genus	Whether the terminal genus assignment is resolved.	FALSE retains the complete unresolved lineage
+inputs/sequence_traits.tsv.gz	prediction_id	Feature name assigned by the local prediction pipeline.	Duplicate strings can occur in different day-specific batches
+inputs/sequence_traits.tsv.gz	feature_id	Taxonomy-side feature label matched to the prediction feature by exact representative DNA sequence within this batch.	Batch-specific identifier
+inputs/sequence_traits.tsv.gz	sequence_sha256	SHA-256 of the representative DNA string using the archived orientation.	64 hexadecimal characters
+inputs/sequence_traits.tsv.gz	marker_16S_copies	Predicted copy number of the 16S rRNA marker in the supplied marker table.	Copies per sequence-associated genome prediction
+inputs/sequence_traits.tsv.gz	metadata_NSTI	Original distance from this study sequence to its closest sequenced reference on the phylogenetic tree.	Nonnegative tree distance
+inputs/sequence_traits.tsv.gz	K00496, K01055, K01856, K03464, K05550	Original predicted KO copy number for the sequence.	Copies in the sequence-associated prediction
+inputs/sequence_abundance.tsv.gz	input_reads	Original count assigned to the sequence in the relevant sample. Only records with a nonzero raw count or normalized abundance are stored.	Read count, omitted sequence/sample positions are zero within the same batch
+inputs/sequence_abundance.tsv.gz	normalized_abundance	Delivered sample count corrected for predicted 16S copy number.	Original read count divided by marker copies, rounded to two decimal places
+inputs/sample_metadata.tsv	full_KO_total	Sum over each sample's original complete unstratified KO table.	Complete predicted KO amount, denominator for source CPM
+inputs/sample_metadata.tsv	sample_weighted_NSTI	Original sample-wide NSTI from the pipeline's KO output.	All retained sequences weighted by their copy-corrected abundance in that sample
+inputs/sample_metadata.tsv	all_retained_normalized_abundance, all_retained_NSTI_weighted_sum	Sum of Q, and sum of Q multiplied by sequence NSTI, respectively, across all retained sequences in that sample.	Their second-to-first ratio reproduces sample_weighted_NSTI
+inputs/sample_KO_totals.tsv	original_KO_total	Original unstratified amount of the given KO in that sample.	All source lineages included, denominator for source_fraction_of_KO
+inputs/figure5_targets.tsv	figure, panel, contrast_id	ID of the current Figure 5 or S4 panel and its signed arithmetic comparison.	5/S4, M, T, PT or D weights are in figure5_contrast_weights.tsv
+inputs/figure5_targets.tsv	archived_delta_CPM	Individually displayed source contrast or temporal change in the published-layout source data.	Signed source CPM difference
+inputs/figure5_contrast_weights.tsv	weight	Coefficient for the cell mean in the indicated arithmetic comparison, shown for nonzero cells.	M, T, PT and D contrast signs follow the manuscript
+inputs/figure5_reference_cell_means.tsv	archived_group_CPM	Archived three-pot mean of this named source for the Figure 5B/C time-course cells.	Source CPM
+inputs/archive_comparison.tsv.gz	archived_amount, archived_source_CPM	Source-by-KO amount and source CPM per sample extracted for comparison with the reconstruction.	Predicted amount and CPM
+inputs/archive_comparison.tsv.gz	archive_table	Archived dataset supplying the numerical comparison.	Names identify internal data versions prior to supplement renumbering
+inputs/batch_coverage.tsv	n_pots, original_prediction_fasta, marker_rows, marker_rows_finite_NSTI	Number of sampled pots, sequences in the prediction FASTA, marker-table rows and rows with finite NSTI for each batch.	Counts
+inputs/batch_coverage.tsv	KO_prediction_rows, n_original_KO_rows	Number of sequence rows with predicted KO copy profiles, number of KO feature rows in the complete unstratified sample table.	Counts with different entities
+inputs/batch_coverage.tsv	retained_normalized_sequences, retained_with_exact_taxonomy, retained_with_finite_NSTI	All sequences present in the delivered normalized abundance table, with an exact sequence-to-lineage mapping and with a usable NSTI, respectively.	Counts
+inputs/batch_coverage.tsv	figure_lineage_retained_sequences, figure_lineage_retained_with_finite_NSTI	All retained sequences belonging to any of the eight individually displayed lineages, followed by the subset with finite NSTI.	Includes sequences with zero copies of all examined KOs
+inputs/batch_coverage.tsv	maximum_copy_correction_error	Maximum absolute difference between normalized abundance and the rounded read-count/marker-copy calculation across all retained sequences.	Normalized abundance units
+inputs/cross_batch_identifier_audit.tsv	retained_day60, retained_day150, overlapping_prediction_label_strings	Size of each retained sequence set and number of label strings appearing in both.	Equal label strings are not an identity criterion
+inputs/cross_batch_identifier_audit.tsv	shared_exact_sequence_fingerprints, exact_sequences_with_same_label, exact_sequences_with_different_label	Number of common DNA fingerprints and numbers retaining or changing the prediction label.	Counts of unique sequence fingerprints
+inputs/shared_sequence_pairs.tsv.gz	*_60, *_150	The local prediction label, 16S copies, original NSTI and five predicted KO copy numbers of the same exact sequence in each batch.	Join between batches is by sequence_sha256
+inputs/shared_exact_sequence_trait_audit.tsv	variable, exact_shared_sequences, matched_nonmissing, n_different, max_absolute_difference	Number of pairs, number with finite values at both dates, number with any numerical difference and maximum absolute difference, by variable.	Sequence counts and copy-number or NSTI units
+inputs/sample_NSTI_weight_check.tsv	n_pots, delivered_mean, delivered_min, delivered_max	Across-pot summary of the original sample-wide NSTI within one batch.	Number of samples and tree distance
+inputs/sample_NSTI_weight_check.tsv	max_abs_error_corrected_abundance_weight, max_abs_error_input_read_weight	Largest absolute difference from the delivered sample NSTI with the stated choice of weights.	Absolute tree distance
+inputs/original_input_fingerprints.tsv	day, role, filename, sha256	Role, original basename and SHA-256 of each original batch input.	Digest of original file bytes
+inputs/placement_provenance.tsv	jplace_format_version, tool_in_record, reference_tree_label, reference_model_label, recorded_placement_flags	Data from the reported EPA-ng invocations. The jplace version identifies the file format.	Text and format number
+inputs/placement_provenance.tsv	epa_jplace_sha256, embedded_tree_sha256, delivered_ref_MSA_sha256	Digests of the jplace file, its embedded reference-tree text and the delivered reference-alignment file.	SHA-256
+inputs/placement_provenance.tsv	exact_PICRUSt2_version, reference_release, full_pipeline_parameters	Verification status for the original software release, database release and pipeline configuration.	unverified when unsupplied
+inputs/analysis_software.tsv	package, version, source, use	Software used to extract inputs and calculate or reproduce the audit.	Package name, measured runtime version, distributor and purpose
+results/per_pot.tsv	n_contributing_sequences, n_sequences_with_NSTI	Number of distinct positive contributors to this source and KO in this pot, and number with a usable NSTI.	Counts
+results/per_pot.tsv	source_amount, matched_amount	Sum of normalized abundance multiplied by predicted KO copies, including all contributors or only those with known NSTI.	Predicted amount
+results/per_pot.tsv	matched_contribution_fraction	Matched amount divided by source amount.	0–1, NA if source_amount is zero
+results/per_pot.tsv	source_CPM	One million times source_amount divided by the same sample's full_KO_total.	CPM of total predicted KO profile
+results/per_pot.tsv	source_fraction_of_KO	Source amount divided by total predicted amount of this KO in the sample.	0–1, NA if total KO amount is zero
+results/per_pot.tsv	source_weighted_NSTI	Mean of finite contributor NSTIs weighted by their contribution to the indicated KO and source in this pot.	Tree distance, NA for zero matched amount
+results/per_pot.tsv	largest_sequence_fraction	Largest individual sequence contribution divided by total contribution of the source and KO in the pot.	0–1, NA for zero source amount
+results/positive_sequence_contributions.tsv	source_amount, fraction_of_pot_source, fraction_of_matched_pot_source	Positive amount for a single sequence, its fraction of total source contribution, and its fraction of source contribution with known NSTI in that pot.	Predicted amount and 0–1 proportions
+results/per_treatment_cell.tsv, results/per_batch.tsv, results/manuscript_examples.tsv	n_pots, n_positive_pots, n_pots_with_NSTI	Number of sampled pots, pots with nonzero source contribution, and pots providing a defined source-specific NSTI.	Denominators for cell or batch summary
+results/per_treatment_cell.tsv, results/per_batch.tsv, results/manuscript_examples.tsv	distinct_contributing_sequences, distinct_sequences_with_NSTI	Number of distinct batch-local sequences that contribute somewhere in this stratum, and number with finite NSTI.	Sequences counted once per source–KO stratum
+results/per_treatment_cell.tsv, results/per_batch.tsv, results/manuscript_examples.tsv	matched_contribution_fraction_min, matched_contribution_fraction_max	Range of pot matching fractions among positive pots.	0–1, NA for a stratum with zero source amount
+results/per_treatment_cell.tsv, results/per_batch.tsv, results/manuscript_examples.tsv	mean_source_CPM, mean_source_fraction_of_KO	Equal-pot arithmetic means of source CPM and within-KO fraction including zero source amounts.	CPM and fraction, undefined within-KO fractions omitted
+results/per_treatment_cell.tsv, results/per_batch.tsv, results/manuscript_examples.tsv	mean_pot_source_NSTI, min_pot_source_NSTI, max_pot_source_NSTI	Arithmetic mean, minimum and maximum of the defined pot-specific source NSTIs.	Tree distance, undefined pots omitted
+per-pot, cell, batch and example tables	contributor_NSTI_min, contributor_NSTI_max	Extreme finite NSTIs among all sequences with positive contribution in the indicated sample or stratum.	Tree distance, including contributors with very little weight
+per-pot, cell, batch and example tables	contributor_NSTI_p10, contributor_NSTI_p50, contributor_NSTI_p90	Smallest observed NSTI whose cumulative matched contribution weight reaches 10%, 50% or 90%. Within each cell or batch, matched weights are first normalized separately in each contributing pot.	Tree distance, equal-pot mixture for a stratum
+results/batch_matching.tsv	sample_KO_source_rows, positive_source_rows, positive_rows_with_NSTI, zero_source_rows	Number of rows, numbers with positive source amount or defined source NSTI, and rows with zero source amount.	Pot–KO–source records
+results/batch_matching.tsv	contributing_sequence_KO_sample_records, records_with_NSTI	Number of positive per-sequence records and number with finite NSTI.	The same sequence may contribute to different KOs or different pots
+results/batch_matching.tsv	distinct_contributing_sequences, distinct_contributing_sequences_with_NSTI	Count of distinct batch-local sequence IDs contributing to any of the examined KO–source pairs, followed by the subset with finite NSTI.	Unique sequence count
+results/batch_matching.tsv	min_positive_pot_matched_fraction, max_positive_pot_matched_fraction	Range of matched amount as a fraction of all source amount in positive source–KO pot records.	0–1
+results/figure5_contrast_check.tsv	reconstructed_delta_CPM, abs_CPM_error	Weighted sum of reconstructed cell-mean CPM using the indicated contrast, and absolute discrepancy from its archived value.	Signed CPM change and absolute CPM error
+results/figure5_cell_mean_check.tsv	archived_group_CPM, mean_source_CPM, abs_CPM_error	Archived and reconstructed arithmetic mean of source CPM and their absolute difference for the twelve named Figure 5B/C cells.	CPM
+results/reconstruction_check.tsv	n_*	Counts of matching reference and reconstructed rows, named figure contrasts, and positive observations.	Counts according to the column's indicated entity
+results/reconstruction_check.tsv	max_abs_*_error	Maximum absolute discrepancy against the corresponding archive or figure field.	Amount or CPM as indicated

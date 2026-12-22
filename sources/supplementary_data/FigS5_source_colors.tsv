@@ -1,0 +1,10 @@
+source_id	hex	display_label	scope	reuse_policy	genus_lineage
+"G0667"	"#8C5A99"	"Unclassified Alcaligenaceae [G0667]"	"Source lineage identity in supplementary figures S4 and S5"	"forbid"	"Bacteria|Proteobacteria|Gammaproteobacteria|Burkholderiales|Alcaligenaceae|unclassified_f_Alcaligenaceae"
+"G0688"	"#4C78A8"	"Unclassified Oxalobacteraceae [G0688]"	"Source lineage identity in supplementary figures S4 and S5"	"forbid"	"Bacteria|Proteobacteria|Gammaproteobacteria|Burkholderiales|Oxalobacteraceae|unclassified_f_Oxalobacteraceae"
+"G0059"	"#E69F00"	"Gordonia"	"Source lineage identity in supplementary figures S4 and S5"	"forbid"	"Bacteria|Actinobacteriota|Actinobacteria|Corynebacteriales|Nocardiaceae|Gordonia"
+"G0619"	"#009E73"	"Bradyrhizobium"	"Source lineage identity in supplementary figures S4 and S5"	"forbid"	"Bacteria|Proteobacteria|Alphaproteobacteria|Rhizobiales|Xanthobacteraceae|Bradyrhizobium"
+"G0728"	"#D55E00"	"Pseudomonas"	"Source lineage identity in supplementary figures S4 and S5"	"forbid"	"Bacteria|Proteobacteria|Gammaproteobacteria|Pseudomonadales|Pseudomonadaceae|Pseudomonas"
+"G0630"	"#CC79A7"	"Paracoccus"	"Source lineage identity in supplementary figures S4 and S5"	"forbid"	"Bacteria|Proteobacteria|Alphaproteobacteria|Rhodobacterales|Rhodobacteraceae|Paracoccus"
+"G0687"	"#56B4E9"	"Massilia"	"Source lineage identity in supplementary figures S4 and S5"	"forbid"	"Bacteria|Proteobacteria|Gammaproteobacteria|Burkholderiales|Oxalobacteraceae|Massilia"
+"G0058"	"#4B4B4B"	"Mycobacterium"	"Source lineage identity in supplementary figures S4 and S5"	"forbid"	"Bacteria|Actinobacteriota|Actinobacteria|Corynebacteriales|Mycobacteriaceae|Mycobacterium"
+"Other"	"#C8C8C8"	"Other sources (display only)"	"Source lineage identity in supplementary figures S4 and S5"	"forbid"	NA

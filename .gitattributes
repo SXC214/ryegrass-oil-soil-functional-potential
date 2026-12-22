@@ -1,0 +1,8 @@
+# Exact bytes for the file manifest across platforms.
+* -text
+*.xlsx binary
+*.rds binary
+*.gz binary
+*.R diff
+*.md diff
+*.tsv diff

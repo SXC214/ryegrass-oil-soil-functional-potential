@@ -1,0 +1,9 @@
+component	version	source	purpose
+R	4.4.3	https://cran.r-project.org/	Base, stats and utils
+data.table	1.17.8	https://cran.r-project.org/package=data.table	Data handling and exports
+limma	3.62.2	https://bioconductor.org/packages/limma/	Consensus correlation and moderated linear models
+statmod	1.5.1	https://cran.r-project.org/package=statmod	Correlation and robust empirical Bayes support for limma
+nlme	3.1-167	https://cran.r-project.org/package=nlme	Heteroscedastic generalized least squares
+emmeans	2.0.4	https://cran.r-project.org/package=emmeans	GLS contrasts and Satterthwaite degrees of freedom
+digest	0.6.37	https://cran.r-project.org/package=digest	SHA-256 verification
+readxl	1.4.5	https://cran.r-project.org/package=readxl	Verification against supplementary workbooks

@@ -1,0 +1,40 @@
+location	Chinese	English
+S1–S6 README	工作表	Worksheet
+S1–S6 README	内容与字段说明	Contents and field definitions
+S1 Sample_metadata / S5 Network_context_summary	种植	Planted
+S1 Sample_metadata / S5 Network_context_summary	未种植	Unplanted
+S2 KO_screening	有氧烃类氧化或芳香族中间体开环转化反应	Aerobic hydrocarbon oxidation or ring cleavage of aromatic intermediates
+S2 KO_screening	厌氧芳香族转化反应，未纳入好氧候选主集	Anaerobic aromatic transformation outside the aerobic candidate set
+S2 KO_screening	PHB及低聚物解聚水解反应	Depolymerization and hydrolysis of PHB and its oligomers
+S2 KO_screening	缺乏明确EC反应映射，未纳入候选主集	Excluded because no unambiguous EC-to-reaction mapping was available
+S2 KO_screening	3-羟基丁酸氧化及乙酰乙酸活化汇入乙酰辅酶A反应	3-Hydroxybutyrate oxidation and acetoacetate activation leading to acetyl-CoA
+S2 KO_screening	胞内PHB合成与储存周转反应	Intracellular PHB biosynthesis, storage and turnover
+S2 KO_screening	脂肪酸β-氧化下游衔接反应	Downstream steps in fatty acid β-oxidation
+S2 KO_screening	乙酰辅酶A、三羧酸循环及乙醛酸支路中心碳周转反应	Central carbon metabolism involving acetyl-CoA, the TCA cycle and the glyoxylate shunt
+S2 KO_screening	名称相近但底物或催化特异性不匹配（4-羟基丁酸、烷基磺酸、长链醛氧化或非特异P450等）	Similar name but mismatched substrate or catalytic specificity, including 4-hydroxybutyrate, alkanesulfonate, long-chain aldehyde oxidation and nonspecific P450 activity
+S2 Pathway_screening	上位复合超级通路，与已纳入的具体分步通路高度重叠	Superpathway overlapping extensively with the individual pathways retained
+S2 Pathway_screening	芳香族化合物及其中间体有氧降解途径	Aerobic degradation of aromatic compounds and their intermediates
+S2 Pathway_screening	厌氧苯甲酰辅酶A还原途径，未纳入好氧候选主集	Anaerobic benzoyl-CoA reduction outside the aerobic candidate set
+S2 Pathway_screening	氮、硫或自养固碳途径，超出目标碳转化范围	Nitrogen or sulfur metabolism or autotrophic carbon fixation outside the target set
+S2 Pathway_screening	下游乙酰辅酶A、三羧酸循环及乙醛酸支路途径	Downstream pathways involving acetyl-CoA, the TCA cycle and the glyoxylate shunt
+S2 Pathway_screening	烷烃初始氧化途径	Initial alkane oxidation
+S2 Pathway_screening	原核脂肪酸β-氧化下游途径	Downstream prokaryotic fatty acid β-oxidation
+S2 Pathway_screening	不饱和奇数链脂肪酸β-氧化相关途径	β-Oxidation of unsaturated odd-chain fatty acids
+S2 Pathway_screening	不饱和偶数链脂肪酸β-氧化相关途径	β-Oxidation of unsaturated even-chain fatty acids
+S2 Pathway_screening	3-羟基丁酸氧化后乙酰乙酸活化利用途径	Acetoacetate activation and utilization following 3-hydroxybutyrate oxidation
+S2 Pathway_screening	胞内PHB生物合成与储存周转途径	Intracellular PHB biosynthesis, storage and turnover
+S2 Pathway_screening	游离3-羟基丁酸合成支路，非外源HB氧化分解途径	Biosynthesis of free 3-hydroxybutyrate, outside the target pathway of exogenous HB oxidation
+S2 Pathway_screening	经龙胆酸的芳香族中间体开环途径	Ring cleavage of aromatic intermediates via gentisate
+S2 Pathway_screening	经龙胆酸的芳香族中间体开环相关途径	Pathway associated with ring cleavage of aromatic intermediates via gentisate
+S2 Pathway_screening	三羧酸循环与乙醛酸支路复合超级通路，与分步通路重叠	Superpathway combining the TCA cycle and glyoxylate shunt, overlapping with individual pathways
+S2 Pathway_screening	脂肪酸β-氧化与乙醛酸循环复合超级通路，与具体分步通路重叠	Superpathway combining fatty acid β-oxidation and the glyoxylate cycle, overlapping with individual steps
+S2 Pathway_screening	催化烷基磺酸脱磺而非石油烷烃氧化	Alkanesulfonate desulfonation, outside the scope of petroleum alkane oxidation
+S2 Pathway_screening	真核过氧化物酶体β-氧化注释条目，不适用于原核体系	Eukaryotic peroxisomal β-oxidation outside the prokaryotic scope
+S3 All71_results / S3 Contrast_definitions	同一时点与添加条件：种植减未种植	Planting effect at a given time and amendment condition (planted minus unplanted)
+S3 All71_results / S3 Contrast_definitions	同材料、时点与种植状态：较高剂量减较低剂量	Higher minus lower dose of the same amendment at a given time and planting status
+S3 All71_results / S3 Contrast_definitions	单处理跨期变化：第150天减第60天	Within-treatment change from day 60 to day 150 (day 150 minus day 60)
+S3 All71_results / S3 Contrast_definitions	种植×剂量交互：种植组剂量差减未种植组剂量差	Planting × dose interaction (dose contrast in planted pots minus that in unplanted pots)
+S3 All71_results / S3 Contrast_definitions	条件内种植×时间交互：种植组时间差减未种植组时间差	Planting × time interaction within an amendment condition (temporal change in planted pots minus that in unplanted pots)
+S3 All71_results / S3 Contrast_definitions	材料内剂量×时间交互：高剂量时间差减低剂量时间差	Dose × time interaction for the same amendment (temporal change at the higher dose minus that at the lower dose)
+S3 All71_results / S3 Contrast_definitions	种植×剂量×时间交互：种植组剂量时间差减未种植组剂量时间差	Planting × dose × time interaction (dose × time interaction in planted pots minus that in unplanted pots)
+S3 All71_results / S3 Contrast_definitions / S3 Key_M_interactions / S4 HB150_M_4KO_ranked	添加条件相对无添加对照的种植×时间交互差	Difference in planting × time interactions (amended minus unamended)

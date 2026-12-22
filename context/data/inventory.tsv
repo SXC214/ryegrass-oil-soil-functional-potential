@@ -1,0 +1,13 @@
+network_id	group_id	network_tier	material	planting	day	n
+"P0_HB_SET_D60"	"P0_HB_SET"	"material"	"HB"	0	60	9
+"P0_PHB_SET_D60"	"P0_PHB_SET"	"material"	"PHB"	0	60	6
+"P0_HB_SET_D150"	"P0_HB_SET"	"material"	"HB"	0	150	9
+"P0_PHB_SET_D150"	"P0_PHB_SET"	"material"	"PHB"	0	150	6
+"P1_HB_SET_D60"	"P1_HB_SET"	"material"	"HB"	1	60	9
+"P1_PHB_SET_D60"	"P1_PHB_SET"	"material"	"PHB"	1	60	6
+"P1_HB_SET_D150"	"P1_HB_SET"	"material"	"HB"	1	150	9
+"P1_PHB_SET_D150"	"P1_PHB_SET"	"material"	"PHB"	1	150	6
+"P0_D60"	"P0"	"planting"	"all_additions"	0	60	18
+"P0_D150"	"P0"	"planting"	"all_additions"	0	150	18
+"P1_D60"	"P1"	"planting"	"all_additions"	1	60	18
+"P1_D150"	"P1"	"planting"	"all_additions"	1	150	18

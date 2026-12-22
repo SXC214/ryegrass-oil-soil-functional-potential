@@ -1,0 +1,4 @@
+inputs/*.tsv text eol=lf
+reference/*.tsv text eol=lf
+*.rds binary
+*.gz binary

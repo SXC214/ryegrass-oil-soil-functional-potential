@@ -1,0 +1,3 @@
+day	n_pots	original_prediction_fasta	marker_rows	marker_rows_finite_NSTI	KO_prediction_rows	n_original_KO_rows	retained_normalized_sequences	retained_with_exact_taxonomy	retained_with_finite_NSTI	figure_lineage_retained_sequences	figure_lineage_retained_with_finite_NSTI	maximum_copy_correction_error
+60	36	6321	6319	6319	6319	7766	6279	6279	6279	252	252	0
+150	36	10773	10771	10771	10771	7788	10725	10725	10725	420	420	0

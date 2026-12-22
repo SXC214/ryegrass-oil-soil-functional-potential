@@ -1,0 +1,9 @@
+id	domain	chemical	feature	feature_type	label
+"CF01"	"TPH"	"TPH"	"K00496"	"KO"	"alkB"
+"CF02"	"TPH"	"TPH"	"K05550"	"KO"	"benB"
+"CF03"	"TPH"	"TPH"	"K03381"	"KO"	"catA"
+"CF04"	"TPH"	"TPH"	"PWY-5415"	"MetaCyc"	"catechol meta-cleavage I"
+"CF05"	"acid"	"OA01"	"K00019"	"KO"	"bdhA"
+"CF06"	"acid"	"OA23"	"K05549"	"KO"	"benA"
+"CF07"	"acid"	"OA23"	"K05550"	"KO"	"benB"
+"CF08"	"acid"	"OA26"	"K00481"	"KO"	"pobA"
