@@ -1,4 +1,4 @@
-# Data and code availability
+# Data and code
 
 ## Data
 
@@ -13,10 +13,6 @@ The [sample table](../metadata/samples.tsv) and [pairing key](../metadata/paired
 | [Soil chemistry](../context/data/chemistry.tsv) | Total petroleum hydrocarbons in all 36 pots and three organic acids in the 18 planted pots |
 
 The [combined table](../metadata/sample_data.tsv) links sample identifiers to weighted NSTI, measured soil chemistry and predicted abundances for 83 KOs and 19 pathways. The [field definitions](../metadata/README.md) give units and explain missing values.
-
-### Sequence data
-
-The authors plan to release the raw 16S rRNA gene reads through a public sequence archive upon acceptance of the manuscript. This repository contains processed data only.
 
 ## Code
 
