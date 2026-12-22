@@ -1,6 +1,6 @@
 # Supplementary tables
 
-The six supplementary workbooks contain 36 data sheets. The README sheets and some category labels are in Chinese. See the [bilingual glossary](glossary.tsv) for translations of terms and short phrases. The R scripts use the original worksheet names.
+The six supplementary workbooks contain 36 data sheets. The README sheets and some category labels are in Chinese. See the [bilingual glossary](glossary.tsv) for translations of terms and short phrases. The R scripts use the original worksheet names. Curated English submission versions of Tables S1–S6 (with the Table S3 cell B2 and Table S4 cell B4 README errata below corrected) are provided as Supplementary Material with the manuscript; the original workbooks are retained here unchanged for exact reproducibility with the R scripts and `MANIFEST.tsv`.
 
 ## Corrections and interpretation
 

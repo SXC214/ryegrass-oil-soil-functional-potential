@@ -14,6 +14,8 @@ The [sample table](../metadata/samples.tsv) and [pairing key](../metadata/paired
 
 The [combined table](../metadata/sample_data.tsv) links sample identifiers to weighted NSTI, measured soil chemistry and predicted abundances for 83 KOs and 19 pathways. The [field definitions](../metadata/README.md) give units and explain missing values.
 
+Raw 16S rRNA gene amplicon sequencing reads (72 paired samples) are not stored in this repository and are available from the corresponding author (Ju Wang, `wangju@jlu.edu.cn`) upon reasonable academic request.
+
 ## Code
 
 The [R workflows](REPRODUCTION.md) cover functional contrasts, sensitivity analyses, lineage contributions, co-occurrence networks, chemical regressions and all 12 figures. The [software table](../metadata/software_versions.tsv) lists the versions used for verification.

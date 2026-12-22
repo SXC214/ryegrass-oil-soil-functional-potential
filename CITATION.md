@@ -2,7 +2,7 @@
 
 ## Associated manuscript
 
-黑麦草与外源碳对模拟石油污染土壤细菌预测功能及菌属来源的阶段影响
+Sun, X., Wang, J., Fang, C., Wang, Z., Xu, S. Stage-Dependent Effects of Perennial Ryegrass and Exogenous Carbon Amendments on Predicted Bacterial Carbon-Transformation Functions and Taxonomic Sources in Oil-Spiked Soil.
 
 To cite the data or code, identify the repository and the exact revision you used. A permanent link to the commit or a DOI for the archived release identifies the files listed in [MANIFEST.tsv](MANIFEST.tsv).
 
